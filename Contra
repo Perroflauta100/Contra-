@@ -1,0 +1,652 @@
+#EXTM3U
+#EXTINF:-1 tvg-ID="beinsportsglobalar.qa" tvg-name="AR - BEINSPORTS SD" tvg-logo="http://logo.123sat.net/logo2026/logos/93.png" group-title="AR| BEINSPORT SD",AR - BEINSPORTS SD
+http://4979.solafile.com:2082/110020303502318/11516111/281374
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="AR - BEINSPORTS 1 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/8118.png" group-title="AR| BEINSPORT SD",AR - BEINSPORTS 1 SD
+http://4979.solafile.com:2082/110020303502318/11516111/131735
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="AR - BEINSPORTS 2 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/8510.png" group-title="AR| BEINSPORT SD",AR - BEINSPORTS 2 SD
+http://4979.solafile.com:2082/110020303502318/11516111/131732
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="AR - BEINSPORTS 3 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/8511.png" group-title="AR| BEINSPORT SD",AR - BEINSPORTS 3 SD
+http://4979.solafile.com:2082/110020303502318/11516111/131756
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="AR - BEINSPORTS 4 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/8111.png" group-title="AR| BEINSPORT SD",AR - BEINSPORTS 4 SD
+http://4979.solafile.com:2082/110020303502318/11516111/131753
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="AR - BEINSPORTS 5 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/8112.png" group-title="AR| BEINSPORT SD",AR - BEINSPORTS 5 SD
+http://4979.solafile.com:2082/110020303502318/11516111/131750
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="AR - BEINSPORTS 6 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/8113.png" group-title="AR| BEINSPORT SD",AR - BEINSPORTS 6 SD
+http://4979.solafile.com:2082/110020303502318/11516111/131747
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="AR - BEINSPORTS 7 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/8114.png" group-title="AR| BEINSPORT SD",AR - BEINSPORTS 7 SD
+http://4979.solafile.com:2082/110020303502318/11516111/131744
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="AR - BEINSPORTS 8 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/8115.png" group-title="AR| BEINSPORT SD",AR - BEINSPORTS 8 SD
+http://4979.solafile.com:2082/110020303502318/11516111/131741
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="AR - BEINSPORTS 9 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/8116.png" group-title="AR| BEINSPORT SD",AR - BEINSPORTS 9 SD
+http://4979.solafile.com:2082/110020303502318/11516111/131738
+#EXTINF:-1 tvg-ID="beinsportsnewsar.qa" tvg-name="AR - BEINSPORTS NEWS HD" tvg-logo="http://logo.123sat.net/logo2026/logos/5135.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS NEWS HD
+http://4979.solafile.com:2082/110020303502318/11516111/21831
+#EXTINF:-1 tvg-ID="beinsportsglobalar.qa" tvg-name="AR - BEINSPORTS HD" tvg-logo="http://logo.123sat.net/logo2026/logos/5134.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS HD
+http://4979.solafile.com:2082/110020303502318/11516111/3795
+#EXTINF:-1 tvg-ID="beinsportsnba.qa" tvg-name="AR - BEINSPORTS NBA" tvg-logo="http://logo.123sat.net/logo2026/logos/522.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS NBA
+http://4979.solafile.com:2082/110020303502318/11516111/85942
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="AR - BEINSPORTS 1 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/118.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/131736
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="AR - BEINSPORTS 2 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/510.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/131733
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="AR - BEINSPORTS 3 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/511.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/131757
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="AR - BEINSPORTS 4 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/111.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS 4 HD
+http://4979.solafile.com:2082/110020303502318/11516111/131754
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="AR - BEINSPORTS 5 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/112.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS 5 HD
+http://4979.solafile.com:2082/110020303502318/11516111/131751
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="AR - BEINSPORTS 6 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/113.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS 6 HD
+http://4979.solafile.com:2082/110020303502318/11516111/131748
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="AR - BEINSPORTS 7 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/114.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS 7 HD
+http://4979.solafile.com:2082/110020303502318/11516111/131745
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="AR - BEINSPORTS 8 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/115.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS 8 HD
+http://4979.solafile.com:2082/110020303502318/11516111/131742
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="AR - BEINSPORTS 9 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/116.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS 9 HD
+http://4979.solafile.com:2082/110020303502318/11516111/131739
+#EXTINF:-1 tvg-ID="beinsports1en.qa" tvg-name="AR - BEINSPORTS 1 EN HD" tvg-logo="http://logo.123sat.net/logo2026/logos/512.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS 1 EN HD
+http://4979.solafile.com:2082/110020303502318/11516111/131728
+#EXTINF:-1 tvg-ID="beinsports2en.qa" tvg-name="AR - BEINSPORTS 2 EN HD" tvg-logo="http://logo.123sat.net/logo2026/logos/513.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS 2 EN HD
+http://4979.solafile.com:2082/110020303502318/11516111/131727
+#EXTINF:-1 tvg-ID="beinsportsxtra1ar.qa" tvg-name="AR - BEINSPORTS XTRA 1" tvg-logo="http://logo.123sat.net/logo2026/logos/8120.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS XTRA 1
+http://4979.solafile.com:2082/110020303502318/11516111/84366
+#EXTINF:-1 tvg-ID="beinsportsxtra2ar.qa" tvg-name="AR - BEINSPORTS XTRA 2" tvg-logo="http://logo.123sat.net/logo2026/logos/110201.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS XTRA 2
+http://4979.solafile.com:2082/110020303502318/11516111/84367
+#EXTINF:-1 tvg-ID="beinsportsxtra2ar.qa" tvg-name="AR - BEINSPORTS XTRA 3" tvg-logo="http://logo.123sat.net/logo2026/logos/110202.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS XTRA 3
+http://4979.solafile.com:2082/110020303502318/11516111/249475
+#EXTINF:-1 tvg-ID="beinsportsafc.qa" tvg-name="AR - BEINSPORTS AFC 1 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/549.png" group-title="AR| BEINSPORT HD",AR - BEINSPORTS AFC 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/106048
+#EXTINF:-1 tvg-ID="beinsportsnews.qa" tvg-name="AR - BEINSPORTS NEWS FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/110.png" group-title="AR| BEINSPORT FHD",AR - BEINSPORTS NEWS FHD
+http://4979.solafile.com:2082/110020303502318/11516111/31469
+#EXTINF:-1 tvg-ID="beinsportsglobal.qa" tvg-name="AR - BEINSPORTS FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5001b.png" group-title="AR| BEINSPORT FHD",AR - BEINSPORTS FHD
+http://4979.solafile.com:2082/110020303502318/11516111/148340
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="AR - BEINSPORTS 1 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5001.png" group-title="AR| BEINSPORT FHD",AR - BEINSPORTS 1 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/131737
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="AR - BEINSPORTS 2 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5002.png" group-title="AR| BEINSPORT FHD",AR - BEINSPORTS 2 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/131734
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="AR - BEINSPORTS 3 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5003.png" group-title="AR| BEINSPORT FHD",AR - BEINSPORTS 3 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/131758
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="AR - BEINSPORTS 4 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5004.png" group-title="AR| BEINSPORT FHD",AR - BEINSPORTS 4 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/131755
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="AR - BEINSPORTS 5 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5005.png" group-title="AR| BEINSPORT FHD",AR - BEINSPORTS 5 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/131752
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="AR - BEINSPORTS 6 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5006.png" group-title="AR| BEINSPORT FHD",AR - BEINSPORTS 6 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/131749
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="AR - BEINSPORTS 7 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5007.png" group-title="AR| BEINSPORT FHD",AR - BEINSPORTS 7 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/131746
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="AR - BEINSPORTS 8 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5008.png" group-title="AR| BEINSPORT FHD",AR - BEINSPORTS 8 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/131743
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="AR - BEINSPORTS 9 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5009.png" group-title="AR| BEINSPORT FHD",AR - BEINSPORTS 9 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/131740
+#EXTINF:-1 tvg-ID="beinsportsglobalar.qa" tvg-name="AR - BEINSPORTS 8K" tvg-logo="http://logo.123sat.net/logo2026/logos/101208.png" group-title="AR| BEINSPORT 8K",AR - BEINSPORTS 8K
+http://4979.solafile.com:2082/110020303502318/11516111/281375
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="AR - BEINSPORTS 1 8K" tvg-logo="http://logo.123sat.net/logo2026/logos/101201.png" group-title="AR| BEINSPORT 8K",AR - BEINSPORTS 1 8K
+http://4979.solafile.com:2082/110020303502318/11516111/110777
+#EXTINF:-1 tvg-ID="beinsports2.qa" tvg-name="AR - BEINSPORTS 2 8K" tvg-logo="http://logo.123sat.net/logo2026/logos/101202.png" group-title="AR| BEINSPORT 8K",AR - BEINSPORTS 2 8K
+http://4979.solafile.com:2082/110020303502318/11516111/110776
+#EXTINF:-1 tvg-ID="beinsports3.qa" tvg-name="AR - BEINSPORTS 3 8K" tvg-logo="http://logo.123sat.net/logo2026/logos/101203.png" group-title="AR| BEINSPORT 8K",AR - BEINSPORTS 3 8K
+http://4979.solafile.com:2082/110020303502318/11516111/110775
+#EXTINF:-1 tvg-ID="beinsports4.qa" tvg-name="AR - BEINSPORTS 4 8K" tvg-logo="http://logo.123sat.net/logo2026/logos/101204.png" group-title="AR| BEINSPORT 8K",AR - BEINSPORTS 4 8K
+http://4979.solafile.com:2082/110020303502318/11516111/110774
+#EXTINF:-1 tvg-ID="beinsports5.qa" tvg-name="AR - BEINSPORTS 5 8K" tvg-logo="http://logo.123sat.net/logo2026/logos/101205.png" group-title="AR| BEINSPORT 8K",AR - BEINSPORTS 5 8K
+http://4979.solafile.com:2082/110020303502318/11516111/110773
+#EXTINF:-1 tvg-ID="beinsports6.qa" tvg-name="AR - BEINSPORTS 6 8K" tvg-logo="http://logo.123sat.net/logo2026/logos/101206.png" group-title="AR| BEINSPORT 8K",AR - BEINSPORTS 6 8K
+http://4979.solafile.com:2082/110020303502318/11516111/110772
+#EXTINF:-1 tvg-ID="beinsports7.qa" tvg-name="AR - BEINSPORTS 7 8K" tvg-logo="http://logo.123sat.net/logo2026/logos/101207.png" group-title="AR| BEINSPORT 8K",AR - BEINSPORTS 7 8K
+http://4979.solafile.com:2082/110020303502318/11516111/110771
+#EXTINF:-1 tvg-ID="beinsports8.qa" tvg-name="AR - BEINSPORTS 8 8K" tvg-logo="http://logo.123sat.net/logo2026/logos/101209.png" group-title="AR| BEINSPORT 8K",AR - BEINSPORTS 8 8K
+http://4979.solafile.com:2082/110020303502318/11516111/110780
+#EXTINF:-1 tvg-ID="beinsports9.qa" tvg-name="AR - BEINSPORTS 9 8K" tvg-logo="http://logo.123sat.net/logo2026/logos/101210.png" group-title="AR| BEINSPORT 8K",AR - BEINSPORTS 9 8K
+http://4979.solafile.com:2082/110020303502318/11516111/110779
+#EXTINF:-1 tvg-ID="beinsports1.qa" tvg-name="AR - BEINSPORTS 1 HEVC" tvg-logo="http://logo.123sat.net/logo2026/logos/118.png" group-title="AR| BEINSPORT HEVC",AR - BEINSPORTS 1 HEVC
+http://4979.solafile.com:2082/110020303502318/11516111/232186
+#EXTINF:-1 tvg-ID="" tvg-name="AR - BEINSPORTS 2 HEVC" tvg-logo="http://logo.123sat.net/logo2026/logos/510.png" group-title="AR| BEINSPORT HEVC",AR - BEINSPORTS 2 HEVC
+http://4979.solafile.com:2082/110020303502318/11516111/232187
+#EXTINF:-1 tvg-ID="" tvg-name="AR - BEINSPORTS 3 HEVC" tvg-logo="http://logo.123sat.net/logo2026/logos/511.png" group-title="AR| BEINSPORT HEVC",AR - BEINSPORTS 3 HEVC
+http://4979.solafile.com:2082/110020303502318/11516111/232188
+#EXTINF:-1 tvg-ID="" tvg-name="AR - BEINSPORTS 4 HEVC" tvg-logo="http://logo.123sat.net/logo2026/logos/111.png" group-title="AR| BEINSPORT HEVC",AR - BEINSPORTS 4 HEVC
+http://4979.solafile.com:2082/110020303502318/11516111/232189
+#EXTINF:-1 tvg-ID="" tvg-name="AR - BEINSPORTS 5 HEVC" tvg-logo="http://logo.123sat.net/logo2026/logos/112.png" group-title="AR| BEINSPORT HEVC",AR - BEINSPORTS 5 HEVC
+http://4979.solafile.com:2082/110020303502318/11516111/232190
+#EXTINF:-1 tvg-ID="" tvg-name="AR - BEINSPORTS 6 HEVC" tvg-logo="http://logo.123sat.net/logo2026/logos/113.png" group-title="AR| BEINSPORT HEVC",AR - BEINSPORTS 6 HEVC
+http://4979.solafile.com:2082/110020303502318/11516111/232191
+#EXTINF:-1 tvg-ID="" tvg-name="AR - BEINSPORTS 7 HEVC" tvg-logo="http://logo.123sat.net/logo2026/logos/114.png" group-title="AR| BEINSPORT HEVC",AR - BEINSPORTS 7 HEVC
+http://4979.solafile.com:2082/110020303502318/11516111/232192
+#EXTINF:-1 tvg-ID="" tvg-name="AR - BEINSPORTS 8 HEVC" tvg-logo="http://logo.123sat.net/logo2026/logos/115.png" group-title="AR| BEINSPORT HEVC",AR - BEINSPORTS 8 HEVC
+http://4979.solafile.com:2082/110020303502318/11516111/232193
+#EXTINF:-1 tvg-ID="" tvg-name="AR - BEINSPORTS 9 HEVC" tvg-logo="http://logo.123sat.net/logo2026/logos/116.png" group-title="AR| BEINSPORT HEVC",AR - BEINSPORTS 9 HEVC
+http://4979.solafile.com:2082/110020303502318/11516111/232194
+#EXTINF:-1 tvg-ID="" tvg-name="TOD - BEIN EVENTS 1 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/94.png" group-title="AR| BEIN TOD",TOD - BEIN EVENTS 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/273026
+#EXTINF:-1 tvg-ID="" tvg-name="TOD - BEIN EVENTS 2 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/94.png" group-title="AR| BEIN TOD",TOD - BEIN EVENTS 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/273027
+#EXTINF:-1 tvg-ID="" tvg-name="TOD - BEIN EVENTS 3 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/94.png" group-title="AR| BEIN TOD",TOD - BEIN EVENTS 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/273028
+#EXTINF:-1 tvg-ID="" tvg-name="TOD - BEIN EVENTS 1 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/94.png" group-title="AR| BEIN TOD",TOD - BEIN EVENTS 1 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/273029
+#EXTINF:-1 tvg-ID="" tvg-name="TOD - BEIN EVENTS 2 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/94.png" group-title="AR| BEIN TOD",TOD - BEIN EVENTS 2 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/273030
+#EXTINF:-1 tvg-ID="" tvg-name="TOD - BEIN EVENTS 3 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/94.png" group-title="AR| BEIN TOD",TOD - BEIN EVENTS 3 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/273031
+#EXTINF:-1 tvg-ID="" tvg-name="TOD - BEIN EVENTS 4" tvg-logo="http://logo.123sat.net/logo2026/logos/94.png" group-title="AR| BEIN TOD",TOD - BEIN EVENTS 4
+http://4979.solafile.com:2082/110020303502318/11516111/273032
+#EXTINF:-1 tvg-ID="" tvg-name="TOD - BEIN EVENTS 8" tvg-logo="http://logo.123sat.net/logo2026/logos/94.png" group-title="AR| BEIN TOD",TOD - BEIN EVENTS 8
+http://4979.solafile.com:2082/110020303502318/11516111/273036
+#EXTINF:-1 tvg-ID="" tvg-name="TOD - BEIN EVENTS 5" tvg-logo="http://logo.123sat.net/logo2026/logos/94.png" group-title="AR| BEIN TOD",TOD - BEIN EVENTS 5
+http://4979.solafile.com:2082/110020303502318/11516111/273033
+#EXTINF:-1 tvg-ID="" tvg-name="TOD - BEIN EVENTS 6" tvg-logo="http://logo.123sat.net/logo2026/logos/94.png" group-title="AR| BEIN TOD",TOD - BEIN EVENTS 6
+http://4979.solafile.com:2082/110020303502318/11516111/273034
+#EXTINF:-1 tvg-ID="" tvg-name="TOD - BEIN EVENTS 7" tvg-logo="http://logo.123sat.net/logo2026/logos/94.png" group-title="AR| BEIN TOD",TOD - BEIN EVENTS 7
+http://4979.solafile.com:2082/110020303502318/11516111/273035
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 1 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/273143
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 1 4K" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 1 4K
+http://4979.solafile.com:2082/110020303502318/11516111/273149
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 1 SD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 1 SD
+http://4979.solafile.com:2082/110020303502318/11516111/273137
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 2 SD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 2 SD
+http://4979.solafile.com:2082/110020303502318/11516111/273138
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 2 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/273144
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 2 4K" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 2 4K
+http://4979.solafile.com:2082/110020303502318/11516111/273150
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 3 SD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 3 SD
+http://4979.solafile.com:2082/110020303502318/11516111/273139
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 3 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/273145
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 3 4K" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 3 4K
+http://4979.solafile.com:2082/110020303502318/11516111/273151
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 4 SD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 4 SD
+http://4979.solafile.com:2082/110020303502318/11516111/273140
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 4 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 4 HD
+http://4979.solafile.com:2082/110020303502318/11516111/273146
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 4 4K" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 4 4K
+http://4979.solafile.com:2082/110020303502318/11516111/273152
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 5 SD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 5 SD
+http://4979.solafile.com:2082/110020303502318/11516111/273141
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 5 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 5 HD
+http://4979.solafile.com:2082/110020303502318/11516111/273147
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 5 4K" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 5 4K
+http://4979.solafile.com:2082/110020303502318/11516111/273153
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 6 4K" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 6 4K
+http://4979.solafile.com:2082/110020303502318/11516111/273154
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 6 SD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 6 SD
+http://4979.solafile.com:2082/110020303502318/11516111/273142
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 6 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 6 HD
+http://4979.solafile.com:2082/110020303502318/11516111/273148
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 7 4K" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 7 4K
+http://4979.solafile.com:2082/110020303502318/11516111/273155
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 8 4K" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 8 4K
+http://4979.solafile.com:2082/110020303502318/11516111/273156
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 9 4K" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 9 4K
+http://4979.solafile.com:2082/110020303502318/11516111/273157
+#EXTINF:-1 tvg-ID="" tvg-name="Alwan - Sport 10 4K" tvg-logo="https://aptvpix.net/pubs/2024/picons/alwanryadia.png" group-title="AR| BEIN ALWAN",Alwan - Sport 10 4K
+http://4979.solafile.com:2082/110020303502318/11516111/273158
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - ESPN 1 HD" tvg-logo="" group-title="LA| ARGENTINA",ARG - ESPN 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/250603
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - ESPN 4 FHD" tvg-logo="https://i.ibb.co/DzkJ4PF/ESPN-4.png" group-title="LA| ARGENTINA",ARG - ESPN 4 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/250673
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - ESPN EXTRA (TEST)" tvg-logo="https://curl.pk/img/u/373e1d2ce4bd0c5cabf9f7e5b27303eb9060.jpg" group-title="LA| ARGENTINA",ARG - ESPN EXTRA (TEST)
+http://4979.solafile.com:2082/110020303502318/11516111/250604
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - ESPN EXTRA HD" tvg-logo="http://kongking.shop:80/images/RFpGgiFIwD-zg89GX_bnrLd8I6goRRFfXTdLMhD-WuZRmvjkpGhlQ1uoBGuSN8ZWvRltPa4P5b7La60vTvo7F5zvEgII4lhTmidpW-kJ7iXddcVp3uLpXe_1j3aD3Wxi.png" group-title="LA| ARGENTINA",ARG - ESPN EXTRA HD
+http://4979.solafile.com:2082/110020303502318/11516111/250674
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - HYBRED HD" tvg-logo="http://kongking.shop:80/images/UEyo7gYiTVHWkmFhe1qH1jYiHwnlO87qws3fbL_istHYd4Sut6_to6oIndOadeBgEsyjZ3fHJT5Eaf9QVyGDjgzP9tpVrr4yDOsj9-l9Krc.png" group-title="LA| ARGENTINA",ARG - HYBRED HD
+http://4979.solafile.com:2082/110020303502318/11516111/250677
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - ESPN HD" tvg-logo="https://a1.espncdn.com/combiner/i?img=/i/espn/espn_logos/espn_red.png" group-title="LA| ARGENTINA",ARG - ESPN HD
+http://4979.solafile.com:2082/110020303502318/11516111/250678
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - FOX SPORTS 2 FHD (CENTRO)" tvg-logo="" group-title="LA| ARGENTINA",ARG - FOX SPORTS 2 FHD (CENTRO)
+http://4979.solafile.com:2082/110020303502318/11516111/250602
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250590
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250605
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250661
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY 10 (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY 10 (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250606
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY 2 (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY 2 (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250607
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY 3 (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY 3 (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250608
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY 4 (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY 4 (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250609
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY 5 (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY 5 (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250610
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY 6 (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY 6 (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250611
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY 7 (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY 7 (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250612
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY 8 (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY 8 (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250613
+#EXTINF:-1 tvg-ID="" tvg-name="ARG - TYC SPORTS PLAY 9 (EVENTOS)" tvg-logo="https://www.totalmedios.com/img/noticias/2014/11/54785c051f4c7__838x390.jpg" group-title="LA| ARGENTINA",ARG - TYC SPORTS PLAY 9 (EVENTOS)
+http://4979.solafile.com:2082/110020303502318/11516111/250614
+
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Sky RACING 2" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Sky RACING 2
+http://4979.solafile.com:2082/110020303502318/11516111/270686
+#EXTINF:-1 tvg-ID="" tvg-name="AU - SKY RACING 1" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - SKY RACING 1
+http://4979.solafile.com:2082/110020303502318/11516111/270685
+#EXTINF:-1 tvg-ID="" tvg-name="AU - RACING.COM FHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - RACING.COM FHD
+http://4979.solafile.com:2082/110020303502318/11516111/270684
+#EXTINF:-1 tvg-ID="" tvg-name="AU - RACING.COM HD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - RACING.COM HD
+http://4979.solafile.com:2082/110020303502318/11516111/270683
+#EXTINF:-1 tvg-ID="" tvg-name="AU - UFC Fight Pass UHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - UFC Fight Pass UHD
+http://4979.solafile.com:2082/110020303502318/11516111/270682
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 507 FHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 507 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/270681
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 507" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 507
+http://4979.solafile.com:2082/110020303502318/11516111/270680
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 506 FHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 506 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/270679
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 506" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 506
+http://4979.solafile.com:2082/110020303502318/11516111/270678
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 505 FHD.." tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 505 FHD..
+http://4979.solafile.com:2082/110020303502318/11516111/270677
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 505" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 505
+http://4979.solafile.com:2082/110020303502318/11516111/270676
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 504 FHD.." tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 504 FHD..
+http://4979.solafile.com:2082/110020303502318/11516111/270675
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 504" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 504
+http://4979.solafile.com:2082/110020303502318/11516111/270674
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 503 FHD.." tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 503 FHD..
+http://4979.solafile.com:2082/110020303502318/11516111/270673
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 503" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 503
+http://4979.solafile.com:2082/110020303502318/11516111/270672
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 502 FHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 502 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/270671
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 502" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 502
+http://4979.solafile.com:2082/110020303502318/11516111/270670
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 501 FHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 501 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/270669
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports 501" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports 501
+http://4979.solafile.com:2082/110020303502318/11516111/270668
+#EXTINF:-1 tvg-ID="" tvg-name="AU - Fox Sports News FHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - Fox Sports News FHD
+http://4979.solafile.com:2082/110020303502318/11516111/270667
+#EXTINF:-1 tvg-ID="" tvg-name="AU - ESPN 2 FHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - ESPN 2 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/270666
+#EXTINF:-1 tvg-ID="" tvg-name="AU - ESPN 2" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - ESPN 2
+http://4979.solafile.com:2082/110020303502318/11516111/270665
+#EXTINF:-1 tvg-ID="" tvg-name="AU - ESPN 1 FHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - ESPN 1 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/270664
+#EXTINF:-1 tvg-ID="" tvg-name="AU - ESPN 1" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - ESPN 1
+http://4979.solafile.com:2082/110020303502318/11516111/270663
+#EXTINF:-1 tvg-ID="" tvg-name="AU - beIN Sports 3 FHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - beIN Sports 3 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/270662
+#EXTINF:-1 tvg-ID="" tvg-name="AU - beIN Sports 3" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - beIN Sports 3
+http://4979.solafile.com:2082/110020303502318/11516111/270661
+#EXTINF:-1 tvg-ID="" tvg-name="AU - beIN Sports 2 FHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - beIN Sports 2 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/270660
+#EXTINF:-1 tvg-ID="" tvg-name="AU - beIN Sports 2" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - beIN Sports 2
+http://4979.solafile.com:2082/110020303502318/11516111/270659
+#EXTINF:-1 tvg-ID="" tvg-name="AU - beIN Sports 1 FHD" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - beIN Sports 1 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/270658
+#EXTINF:-1 tvg-ID="" tvg-name="AU - beIN Sports 1" tvg-logo="" group-title="ASIA| AUSTRALIA",AU - beIN Sports 1
+http://4979.solafile.com:2082/110020303502318/11516111/270657e
+#EXTINF:-1 tvg-ID="" tvg-name="BE - PLAY SPORTS 1" tvg-logo="http://logo.123sat.net/newlogo/playsports1.png" group-title="EU| BELGIQUE SPORT",BE - PLAY SPORTS 1
+http://4979.solafile.com:2082/110020303502318/11516111/141712
+#EXTINF:-1 tvg-ID="" tvg-name="BE - PLAY SPORTS 2" tvg-logo="http://logo.123sat.net/newlogo/playsports2.png" group-title="EU| BELGIQUE SPORT",BE - PLAY SPORTS 2
+http://4979.solafile.com:2082/110020303502318/11516111/141711
+#EXTINF:-1 tvg-ID="" tvg-name="BE - PLAY SPORTS 3" tvg-logo="http://logo.123sat.net/newlogo/playsports2.png" group-title="EU| BELGIQUE SPORT",BE - PLAY SPORTS 3
+http://4979.solafile.com:2082/110020303502318/11516111/250541
+#EXTINF:-1 tvg-ID="" tvg-name="BE - VOO SPORT WORLD" tvg-logo="http://logo.123sat.net/newlogo/playsports2.png" group-title="EU| BELGIQUE SPORT",BE - VOO SPORT WORLD
+http://4979.solafile.com:2082/110020303502318/11516111/250542
+#EXTINF:-1 tvg-ID="" tvg-name="BE - ELEVEN SPORT 3 HD" tvg-logo="http://logo.123sat.net/newlogo/dazn.png" group-title="EU| BELGIQUE SPORT",BE - ELEVEN SPORT 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/226379
+#EXTINF:-1 tvg-ID="" tvg-name="BE - ELEVEN SPORT 1 HD" tvg-logo="http://logo.123sat.net/newlogo/dazn.png" group-title="EU| BELGIQUE SPORT",BE - ELEVEN SPORT 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/226374
+#EXTINF:-1 tvg-ID="" tvg-name="BE - ELEVEN SPORT 2 HD" tvg-logo="http://logo.123sat.net/newlogo/dazn.png" group-title="EU| BELGIQUE SPORT",BE - ELEVEN SPORT 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/226377
+#EXTINF:-1 tvg-ID="" tvg-name="BE - ELEVEN SPORT 6" tvg-logo="http://logo.123sat.net/newlogo/dazn.png" group-title="EU| BELGIQUE SPORT",BE - ELEVEN SPORT 6
+http://4979.solafile.com:2082/110020303502318/11516111/226378
+#EXTINF:-1 tvg-ID="" tvg-name="BE - ELEVEN SPORT 7" tvg-logo="http://logo.123sat.net/newlogo/dazn.png" group-title="EU| BELGIQUE SPORT",BE - ELEVEN SPORT 7
+http://4979.solafile.com:2082/110020303502318/11516111/226380
+#EXTINF:-1 tvg-ID="" tvg-name="BE - ELEVEN SPORT 4" tvg-logo="http://logo.123sat.net/newlogo/dazn.png" group-title="EU| BELGIQUE SPORT",BE - ELEVEN SPORT 4
+http://4979.solafile.com:2082/110020303502318/11516111/226373
+#EXTINF:-1 tvg-ID="" tvg-name="BE - ELEVEN SPORT 5" tvg-logo="http://logo.123sat.net/newlogo/dazn.png" group-title="EU| BELGIQUE SPORT",BE - ELEVEN SPORT 5
+http://4979.solafile.com:2082/110020303502318/11516111/226376
+#EXTINF:-1 tvg-ID="" tvg-name="BE - ELEVEN SPORTS 8" tvg-logo="http://logo.123sat.net/newlogo/dazn.png" group-title="EU| BELGIQUE SPORT",BE - ELEVEN SPORTS 8
+http://4979.solafile.com:2082/110020303502318/11516111/226381
+#EXTINF:-1 tvg-ID="" tvg-name="BE - ELEVEN SPORTS 1 HD" tvg-logo="http://logo.123sat.net/newlogo/dazn.png" group-title="EU| BELGIQUE SPORT",BE - ELEVEN SPORTS 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/226382
+#EXTINF:-1 tvg-ID="" tvg-name="BE - ELEVEN PRO LEAGUES 1 4K" tvg-logo="http://logo.123sat.net/newlogo/dazn.png" group-title="EU| BELGIQUE SPORT",BE - ELEVEN PRO LEAGUES 1 4K
+http://4979.solafile.com:2082/110020303502318/11516111/226404
+#EXTINF:-1 tvg-ID="" tvg-name="BR - Fox Sports HD" tvg-logo="" group-title="LA| BRAZIL",BR - Fox Sports HD
+http://4979.solafile.com:2082/110020303502318/11516111/269237
+#EXTINF:-1 tvg-ID="" tvg-name="BR - Fox Sports 2 HD" tvg-logo="" group-title="LA| BRAZIL",BR - Fox Sports 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/269236
+#EXTINF:-1 tvg-ID="" tvg-name="BR - Food Network HD" tvg-logo="" group-title="LA| BRAZIL",BR - Food Network HD
+http://4979.solafile.com:2082/110020303502318/11516111/269234
+#EXTINF:-1 tvg-ID="" tvg-name="BR - Fish TV HD" tvg-logo="" group-title="LA| BRAZIL",BR - Fish TV HD
+http://4979.solafile.com:2082/110020303502318/11516111/269233
+#EXTINF:-1 tvg-ID="" tvg-name="BR - ESPN HD" tvg-logo="" group-title="LA| BRAZIL",BR - ESPN HD
+http://4979.solafile.com:2082/110020303502318/11516111/269232
+#EXTINF:-1 tvg-ID="" tvg-name="BR - ESPN Brasil HD" tvg-logo="" group-title="LA| BRAZIL",BR - ESPN Brasil HD
+http://4979.solafile.com:2082/110020303502318/11516111/269231
+#EXTINF:-1 tvg-ID="" tvg-name="BR - ESPN 2 HD" tvg-logo="" group-title="LA| BRAZIL",BR - ESPN 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/269230
+#EXTINF:-1 tvg-ID="" tvg-name="COL - CLARO SPORTS" tvg-logo="http://xplatinmedia.com:8080/images/c54c896042554115942f58312c1cb9e2.png" group-title="LA| COLOMBIA",COL - CLARO SPORTS
+http://4979.solafile.com:2082/110020303502318/11516111/250486
+#EXTINF:-1 tvg-ID="" tvg-name="COL - DIRECTV SPORTS +" tvg-logo="" group-title="LA| COLOMBIA",COL - DIRECTV SPORTS +
+http://4979.solafile.com:2082/110020303502318/11516111/250534
+#EXTINF:-1 tvg-ID="" tvg-name="COL - DIRECTV SPORTS + HD" tvg-logo="" group-title="LA| COLOMBIA",COL - DIRECTV SPORTS + HD
+http://4979.solafile.com:2082/110020303502318/11516111/250533
+#EXTINF:-1 tvg-ID="" tvg-name="COL - DIRECTV SPORTS 2 HD" tvg-logo="" group-title="LA| COLOMBIA",COL - DIRECTV SPORTS 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/250532
+#EXTINF:-1 tvg-ID="" tvg-name="COL - DIRECTV SPORTS HD" tvg-logo="http://kongking.shop:80/images/064u-jvSx2_LW32XFoo867y8z2fpJHmPAGFjEIdrXbUiIn0qQm8Kn12gxcPaA2QqiIdfSnUOeGGCAZS4FhYoQjGBUvh3ex0MHUIOMuC4VD0.png" group-title="LA| COLOMBIA",COL - DIRECTV SPORTS HD
+http://4979.solafile.com:2082/110020303502318/11516111/250521
+#EXTINF:-1 tvg-ID="" tvg-name="COL - DIRECTV SPORTS SD" tvg-logo="http://kongking.shop:80/images/064u-jvSx2_LW32XFoo867y8z2fpJHmPAGFjEIdrXbUiIn0qQm8Kn12gxcPaA2QqiIdfSnUOeGGCAZS4FhYoQjGBUvh3ex0MHUIOMuC4VD0.png" group-title="LA| COLOMBIA",COL - DIRECTV SPORTS SD
+http://4979.solafile.com:2082/110020303502318/11516111/250522
+#EXTINF:-1 tvg-ID="" tvg-name="COL - EL TIEMPO HD" tvg-logo="https://i.ibb.co/G091Hkd/el-tiempo.png" group-title="LA| COLOMBIA",COL - EL TIEMPO HD
+http://4979.solafile.com:2082/110020303502318/11516111/250453
+#EXTINF:-1 tvg-ID="" tvg-name="COL - ESPN SD" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/02/ESPN-Logo-1.png" group-title="LA| COLOMBIA",COL - ESPN SD
+http://4979.solafile.com:2082/110020303502318/11516111/250514
+#EXTINF:-1 tvg-ID="" tvg-name="COL - ESPN HD" tvg-logo="http://kongking.shop:80/images/GaiERX9N6FqLLVStrOp5A83Nkss6SxDOSX-bKFn1bxXF5GEfTMsXK2U9t7HCTT_P52786XJoOWKtKLycyRkvMf4Vid5eRCp60GewGxLcrNP_pzgOjuNWpiN0-5mKflUc.png" group-title="LA| COLOMBIA",COL - ESPN HD
+http://4979.solafile.com:2082/110020303502318/11516111/250515
+#EXTINF:-1 tvg-ID="" tvg-name="COL - ESPN HD" tvg-logo="https://secure.espncdn.com/watchespn/images/channels/e748f3c0-3f7c-3088-a90a-0ccb2588e0ed.png" group-title="LA| COLOMBIA",COL - ESPN HD
+http://4979.solafile.com:2082/110020303502318/11516111/250513
+#EXTINF:-1 tvg-ID="" tvg-name="COL - ESPN HD" tvg-logo="https://secure.espncdn.com/watchespn/images/channels/e748f3c0-3f7c-3088-a90a-0ccb2588e0ed.png" group-title="LA| COLOMBIA",COL - ESPN HD
+http://4979.solafile.com:2082/110020303502318/11516111/250517
+#EXTINF:-1 tvg-ID="" tvg-name="COL - ESPN 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/2560px-ESPN2_logo.svg.png" group-title="LA| COLOMBIA",COL - ESPN 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/250510
+#EXTINF:-1 tvg-ID="" tvg-name="COL - ESPN 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/2560px-ESPN2_logo.svg.png" group-title="LA| COLOMBIA",COL - ESPN 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/250518
+#EXTINF:-1 tvg-ID="" tvg-name="COL - ESPN 3 HD" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/6/6c/Espn3.png" group-title="LA| COLOMBIA",COL - ESPN 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/250511
+#EXTINF:-1 tvg-ID="" tvg-name="COL - ESPN 3 HD" tvg-logo="http://upload.wikimedia.org/wikipedia/commons/6/6c/Espn3.png" group-title="LA| COLOMBIA",COL - ESPN 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/250519
+#EXTINF:-1 tvg-ID="" tvg-name="COL - ESPN 4 HD" tvg-logo="https://i.ibb.co/DzkJ4PF/ESPN-4.png" group-title="LA| COLOMBIA",COL - ESPN 4 HD
+http://4979.solafile.com:2082/110020303502318/11516111/250520
+#EXTINF:-1 tvg-ID="" tvg-name="COL - ESPN 7" tvg-logo="https://forounivers.com/uploads/monthly_2024_02/small.ESPN7.png.5fa651740fb8cbead168e291cfb29069.png" group-title="LA| COLOMBIA",COL - ESPN 7
+http://4979.solafile.com:2082/110020303502318/11516111/250516
+#EXTINF:-1 tvg-ID="" tvg-name="COL - ESPN EXTRA" tvg-logo="http://kongking.shop:80/images/COkEO-FWL6Un57bQno1oDDZsiBeWCSjxPVZv0hLJ3dSnDEwX9B7WvqSc00FUXxOB4-BGZbYNabL41WM_TpoQ3A.png" group-title="LA| COLOMBIA",COL - ESPN EXTRA
+http://4979.solafile.com:2082/110020303502318/11516111/250512
+#EXTINF:-1 tvg-ID="" tvg-name="COL - FOX SPORTS 3 HD" tvg-logo="" group-title="LA| COLOMBIA",COL - FOX SPORTS 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/250523
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - ARENA SPORT 1" tvg-logo="http://logo.123sat.net/newlogo/arenasport3.png" group-title="EU| CROATIA",CRO - ARENA SPORT 1
+http://4979.solafile.com:2082/110020303502318/11516111/249084
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - ARENA SPORT 2" tvg-logo="http://logo.123sat.net/newlogo/arenasport2.png" group-title="EU| CROATIA",CRO - ARENA SPORT 2
+http://4979.solafile.com:2082/110020303502318/11516111/143487
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - ARENA SPORT 3" tvg-logo="http://logo.123sat.net/newlogo/arenasport3.png" group-title="EU| CROATIA",CRO - ARENA SPORT 3
+http://4979.solafile.com:2082/110020303502318/11516111/143485
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - ARENA SPORT 4" tvg-logo="http://logo.123sat.net/newlogo/arenasport4.png" group-title="EU| CROATIA",CRO - ARENA SPORT 4
+http://4979.solafile.com:2082/110020303502318/11516111/143486
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - ARENA SPORT 5" tvg-logo="http://logo.123sat.net/newlogo/arenasport6.png" group-title="EU| CROATIA",CRO - ARENA SPORT 5
+http://4979.solafile.com:2082/110020303502318/11516111/249085
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - ARENA SPORT 6" tvg-logo="http://logo.123sat.net/newlogo/arenasport6.png" group-title="EU| CROATIA",CRO - ARENA SPORT 6
+http://4979.solafile.com:2082/110020303502318/11516111/143488
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - ARENA SPORT 7" tvg-logo="http://logo.123sat.net/newlogo/arenasport3.png" group-title="EU| CROATIA",CRO - ARENA SPORT 7
+http://4979.solafile.com:2082/110020303502318/11516111/249090
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - ARENA SPORT 8" tvg-logo="http://logo.123sat.net/newlogo/arenasport3.png" group-title="EU| CROATIA",CRO - ARENA SPORT 8
+http://4979.solafile.com:2082/110020303502318/11516111/249091
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - ARENA SPORT 9" tvg-logo="http://logo.123sat.net/newlogo/arenasport6.png" group-title="EU| CROATIA",CRO - ARENA SPORT 9
+http://4979.solafile.com:2082/110020303502318/11516111/249086
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - ARENA SPORT 10" tvg-logo="http://logo.123sat.net/newlogo/arenasport3.png" group-title="EU| CROATIA",CRO - ARENA SPORT 10
+http://4979.solafile.com:2082/110020303502318/11516111/249087
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - SPORT KLUB 1" tvg-logo="https://xplanetiptv.com/Logotv/countries/croatia/sportklub-1-hr.png" group-title="EU| CROATIA",CRO - SPORT KLUB 1
+http://4979.solafile.com:2082/110020303502318/11516111/143489
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - SPORT KLUB 2" tvg-logo="http://logo.123sat.net/newlogo/sportklub2.png" group-title="EU| CROATIA",CRO - SPORT KLUB 2
+http://4979.solafile.com:2082/110020303502318/11516111/143490
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - SPORT KLUB 3" tvg-logo="https://xplanetiptv.com/Logotv/countries/croatia/sportklub-3-hr.png" group-title="EU| CROATIA",CRO - SPORT KLUB 3
+http://4979.solafile.com:2082/110020303502318/11516111/143491
+#EXTINF:-1 tvg-ID="" tvg-name="CRO - SPORT KLUB 5" tvg-logo="http://logo.123sat.net/newlogo/sportklub.png" group-title="EU| CROATIA",CRO - SPORT KLUB 5
+http://4979.solafile.com:2082/110020303502318/11516111/143492
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANALPLAY 1 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/110200.png" group-title="EU| FRANCE CANAL+",FR - CANALPLAY 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/225490
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANALPLAY 2 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/110200.png" group-title="EU| FRANCE CANAL+",FR - CANALPLAY 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/225489
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANALPLAY 3 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/110200.png" group-title="EU| FRANCE CANAL+",FR - CANALPLAY 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/225488
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANALPLAY 4 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/110200.png" group-title="EU| FRANCE CANAL+",FR - CANALPLAY 4 HD
+http://4979.solafile.com:2082/110020303502318/11516111/225487
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANALPLAY 5 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/110200.png" group-title="EU| FRANCE CANAL+",FR - CANALPLAY 5 HD
+http://4979.solafile.com:2082/110020303502318/11516111/225486
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANALPLAY 6 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/110200.png" group-title="EU| FRANCE CANAL+",FR - CANALPLAY 6 HD
+http://4979.solafile.com:2082/110020303502318/11516111/225485
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANALPLAY 7 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/110200.png" group-title="EU| FRANCE CANAL+",FR - CANALPLAY 7 HD
+http://4979.solafile.com:2082/110020303502318/11516111/225484
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANALPLAY 8 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/110200.png" group-title="EU| FRANCE CANAL+",FR - CANALPLAY 8 HD
+http://4979.solafile.com:2082/110020303502318/11516111/225483
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANALPLAY 9 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/110200.png" group-title="EU| FRANCE CANAL+",FR - CANALPLAY 9 HD
+http://4979.solafile.com:2082/110020303502318/11516111/225482
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANALPLAY 10 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/110200.png" group-title="EU| FRANCE CANAL+",FR - CANALPLAY 10 HD
+http://4979.solafile.com:2082/110020303502318/11516111/225481
+#EXTINF:-1 tvg-ID="canalplusfoot.fr" tvg-name="FR - CANAL+ FOOT SD" tvg-logo="http://logo.123sat.net/logo2026/logos/1449.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+ FOOT SD
+http://4979.solafile.com:2082/110020303502318/11516111/122570
+#EXTINF:-1 tvg-ID="canalplusfoot.fr" tvg-name="FR - CANAL+ FOOT HD" tvg-logo="http://logo.123sat.net/logo2026/logos/1449.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+ FOOT HD
+http://4979.solafile.com:2082/110020303502318/11516111/122488
+#EXTINF:-1 tvg-ID="canalplusfoot.fr" tvg-name="FR - CANAL+ FOOT FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/1449.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+ FOOT FHD
+http://4979.solafile.com:2082/110020303502318/11516111/111568
+#EXTINF:-1 tvg-ID="canalplussport.fr" tvg-name="FR - CANAL+ SPORT SD" tvg-logo="http://logo.123sat.net/logo2026/logos/202.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+ SPORT SD
+http://4979.solafile.com:2082/110020303502318/11516111/122558
+#EXTINF:-1 tvg-ID="canalplussport.fr" tvg-name="FR - CANAL+ SPORT FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/202.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+ SPORT FHD
+http://4979.solafile.com:2082/110020303502318/11516111/122490
+#EXTINF:-1 tvg-ID="canalplussport.fr" tvg-name="FR - CANAL+ SPORT HD" tvg-logo="http://logo.123sat.net/logo2026/logos/202.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+ SPORT HD
+http://4979.solafile.com:2082/110020303502318/11516111/122521
+#EXTINF:-1 tvg-ID="canalplussport360.fr" tvg-name="FR - CANAL+ 360 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/1439.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+ 360 SD
+http://4979.solafile.com:2082/110020303502318/11516111/122569
+#EXTINF:-1 tvg-ID="canalplussport360.fr" tvg-name="FR - CANAL+ 360 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/1439.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+ 360 HD
+http://4979.solafile.com:2082/110020303502318/11516111/111566
+#EXTINF:-1 tvg-ID="canalplussport360.fr" tvg-name="FR - CANAL+ 360 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/1439.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+ 360 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/111567
+#EXTINF:-1 tvg-ID="canalpluspremierleague.fr" tvg-name="FR - CANAL+ PREMIER LEAGUE HD" tvg-logo="http://logo.123sat.net/newlogo/CANAL+-PREMIER-LEAGUE.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+ PREMIER LEAGUE HD
+http://4979.solafile.com:2082/110020303502318/11516111/122487
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 1 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/2064.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232498
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 2 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/2064.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232497
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 3 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/2064.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232499
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 4 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/2064.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 4 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232491
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 5 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/2064.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 5 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232492
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 6 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/2064.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 6 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232493
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 7 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/2064.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 7 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232494
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 8 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/2064.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 8 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232495
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 9 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/2064.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 9 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232496
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 10 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/canalpluslive.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 10 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232500
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 11 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/canalpluslive.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 11 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232510
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 12 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/canalpluslive.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 12 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232505
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 13 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/canalpluslive.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 13 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232504
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 14 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/canalpluslive.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 14 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232501
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 15 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/canalpluslive.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 15 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232506
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 16 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/canalpluslive.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 16 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232507
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 17 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/canalpluslive.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 17 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232503
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 18 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/canalpluslive.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 18 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232502
+#EXTINF:-1 tvg-ID="" tvg-name="FR - CANAL+LIVE 19 HD" tvg-logo="https://aptvpix.net/pubs/2024/picons/canalpluslive.png" group-title="EU| FRANCE CANAL+SPORT",FR - CANAL+LIVE 19 HD
+http://4979.solafile.com:2082/110020303502318/11516111/232508
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LIGUE1 + 1 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/101220.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/267625
+#EXTINF:-1 tvg-ID="daznligue1.fr" tvg-name="FR - LIGUE1 + 1 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/101220.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 1 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/268406
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LIGUE1 + 2 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/101221.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/267626
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LIGUE1 + 2 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/101221.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 2 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/268409
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LIGUE1 + 3 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/101222.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/267627
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LIGUE1 + 3 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/101222.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 3 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/278541
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LIGUE1 + 4 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/101223.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 4 HD
+http://4979.solafile.com:2082/110020303502318/11516111/267628
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LIGUE1 + 5 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/101224.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 5 HD
+http://4979.solafile.com:2082/110020303502318/11516111/267624
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LIGUE1 + 6 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/101225.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 6 HD
+http://4979.solafile.com:2082/110020303502318/11516111/267630
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LIGUE1 + 7 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/101226.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 7 HD
+http://4979.solafile.com:2082/110020303502318/11516111/268407
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LIGUE1 + 8 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/101227.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 8 HD
+http://4979.solafile.com:2082/110020303502318/11516111/268408
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LIGUE1 + 9 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/101228.png" group-title="EU| FRANCE LIGUE1",FR - LIGUE1 + 9 HD
+http://4979.solafile.com:2082/110020303502318/11516111/278547
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 1" tvg-logo="https://aptvpix.net/pubs/2024/picons/dazn1.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 1
+http://4979.solafile.com:2082/110020303502318/11516111/276154
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 2" tvg-logo="https://aptvpix.net/pubs/2024/picons/dazn2.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 2
+http://4979.solafile.com:2082/110020303502318/11516111/276155
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 3" tvg-logo="https://aptvpix.net/pubs/2024/picons/dazn3.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 3
+http://4979.solafile.com:2082/110020303502318/11516111/276156
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 4" tvg-logo="https://aptvpix.net/pubs/2024/picons/dazn4.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 4
+http://4979.solafile.com:2082/110020303502318/11516111/276157
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENT 5" tvg-logo="https://aptvpix.net/pubs/2024/picons/dazn5.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENT 5
+http://4979.solafile.com:2082/110020303502318/11516111/276153
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENT 6" tvg-logo="https://aptvpix.net/pubs/2024/picons/dazn6.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENT 6
+http://4979.solafile.com:2082/110020303502318/11516111/276159
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENT 7" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENT 7
+http://4979.solafile.com:2082/110020303502318/11516111/276158
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENT 8" tvg-logo="https://aptvpix.net/pubs/2024/picons/daznligue1.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENT 8
+http://4979.solafile.com:2082/110020303502318/11516111/276152
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENT 9" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENT 9
+http://4979.solafile.com:2082/110020303502318/11516111/276160
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENT 10" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENT 10
+http://4979.solafile.com:2082/110020303502318/11516111/276161
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 11" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 11
+http://4979.solafile.com:2082/110020303502318/11516111/276162
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 12" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 12
+http://4979.solafile.com:2082/110020303502318/11516111/276163
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 13" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 13
+http://4979.solafile.com:2082/110020303502318/11516111/276164
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 14" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 14
+http://4979.solafile.com:2082/110020303502318/11516111/276165
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 15" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 15
+http://4979.solafile.com:2082/110020303502318/11516111/276166
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 16" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 16
+http://4979.solafile.com:2082/110020303502318/11516111/276167
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 17" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 17
+http://4979.solafile.com:2082/110020303502318/11516111/276168
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 18" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 18
+http://4979.solafile.com:2082/110020303502318/11516111/276169
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 19" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 19
+http://4979.solafile.com:2082/110020303502318/11516111/276170
+#EXTINF:-1 tvg-ID="" tvg-name="FR - DAZN EVENTS 20" tvg-logo="http://logo.123sat.net/newlogo/DAZN--.png" group-title="EU| FRANCE DAZN EVENT",FR - DAZN EVENTS 20
+http://4979.solafile.com:2082/110020303502318/11516111/276171
+#EXTINF:-1 tvg-ID="beinsports1.fr" tvg-name="FR - BEINSPORT 1 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/515.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122567
+#EXTINF:-1 tvg-ID="beinsports1.fr" tvg-name="FR - BEINSPORT 1 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5014.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT 1 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/122482
+#EXTINF:-1 tvg-ID="beinsports1.fr" tvg-name="FR - BEINSPORT 1 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/515.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT 1 SD
+http://4979.solafile.com:2082/110020303502318/11516111/14278
+#EXTINF:-1 tvg-ID="beinsports2.fr" tvg-name="FR - BEINSPORT 2 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/516.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122566
+#EXTINF:-1 tvg-ID="beinsports2.fr" tvg-name="FR - BEINSPORT 2 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5015.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT 2 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/38
+#EXTINF:-1 tvg-ID="beinsportsmax8.fr" tvg-name="FR - BEINSPORT 2 SD" tvg-logo="http://logo.123sat.net/logo/france/be_in_mena_sports_max_08.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT 2 SD
+http://4979.solafile.com:2082/110020303502318/11516111/122476
+#EXTINF:-1 tvg-ID="beinsports3.fr" tvg-name="FR - BEINSPORT 3 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/517.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122565
+#EXTINF:-1 tvg-ID="beinsports3.fr" tvg-name="FR - BEINSPORT 3 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/5082.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT 3 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/39
+#EXTINF:-1 tvg-ID="beinsports3.fr" tvg-name="FR - BEINSPORT 3 SD" tvg-logo="http://logo.123sat.net/logo2026/logos/206.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT 3 SD
+http://4979.solafile.com:2082/110020303502318/11516111/15532
+#EXTINF:-1 tvg-ID="beinsportsmax5.fr" tvg-name="FR - BEINSPORT MAX 4 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/333.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT MAX 4 HD
+http://4979.solafile.com:2082/110020303502318/11516111/281062
+#EXTINF:-1 tvg-ID="beinsportsmax5.fr" tvg-name="FR - BEINSPORT MAX 5 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/334.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT MAX 5 HD
+http://4979.solafile.com:2082/110020303502318/11516111/249587
+#EXTINF:-1 tvg-ID="beinsportsmax6.fr" tvg-name="FR - BEINSPORT MAX 6 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/335.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT MAX 6 HD
+http://4979.solafile.com:2082/110020303502318/11516111/249588
+#EXTINF:-1 tvg-ID="beinsportsmax7.fr" tvg-name="FR - BEINSPORT MAX 7 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/343.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT MAX 7 HD
+http://4979.solafile.com:2082/110020303502318/11516111/249589
+#EXTINF:-1 tvg-ID="beinsportsmax8.fr" tvg-name="FR - BEINSPORT MAX 8 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/344.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT MAX 8 HD
+http://4979.solafile.com:2082/110020303502318/11516111/249590
+#EXTINF:-1 tvg-ID="beinsportsmax9.fr" tvg-name="FR - BEINSPORT MAX 9 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/345.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT MAX 9 HD
+http://4979.solafile.com:2082/110020303502318/11516111/249591
+#EXTINF:-1 tvg-ID="beinsportsmax10.fr" tvg-name="FR - BEINSPORT MAX 10 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/346.png" group-title="EU| FRANCE BEINSPORTS",FR - BEINSPORT MAX 10 HD
+http://4979.solafile.com:2082/110020303502318/11516111/249592
+#EXTINF:-1 tvg-ID="eurosport1.fr" tvg-name="FR - EUROSPORT 1 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/16102.png" group-title="EU| FRANCE SPORT",FR - EUROSPORT 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/249600
+#EXTINF:-1 tvg-ID="eurosport1.fr" tvg-name="FR - EUROSPORT 1 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/16102.png" group-title="EU| FRANCE SPORT",FR - EUROSPORT 1 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/122475
+#EXTINF:-1 tvg-ID="eurosport2.fr" tvg-name="FR - EUROSPORT 2 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/16104.png" group-title="EU| FRANCE SPORT",FR - EUROSPORT 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/166
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - L'EQUIPE" tvg-logo="http://logo.123sat.net/logo2026/logos/267.png" group-title="EU| FRANCE SPORT",FR - L'EQUIPE
+http://4979.solafile.com:2082/110020303502318/11516111/122533
+#EXTINF:-1 tvg-ID="golfplus.fr" tvg-name="FR - GOLF+" tvg-logo="http://logo.123sat.net/logo2026/logos/1299.png" group-title="EU| FRANCE SPORT",FR - GOLF+
+http://4979.solafile.com:2082/110020303502318/11516111/122493
+#EXTINF:-1 tvg-ID="infosportplus.fr" tvg-name="FR - INFOSPORT+" tvg-logo="http://logo.123sat.net/logo2026/logos/250.png" group-title="EU| FRANCE SPORT",FR - INFOSPORT+
+http://4979.solafile.com:2082/110020303502318/11516111/122483
+#EXTINF:-1 tvg-ID="automotolachaine.fr" tvg-name="FR - AUTOMOTO" tvg-logo="http://logo.123sat.net/logo2026/logos/268.png" group-title="EU| FRANCE SPORT",FR - AUTOMOTO
+http://4979.solafile.com:2082/110020303502318/11516111/249111
+#EXTINF:-1 tvg-ID="eurosport1.fr" tvg-name="FR - BBC TOP GEAR" tvg-logo="http://logo.123sat.net/logo2026/logos/16102.png" group-title="EU| FRANCE SPORT",FR - BBC TOP GEAR
+http://4979.solafile.com:2082/110020303502318/11516111/279072
+#EXTINF:-1 tvg-ID="" tvg-name="FR - TENNIS CH" tvg-logo="http://logo.protv.cc/picons-dino/logos/AUTO-PLUS.png" group-title="EU| FRANCE SPORT",FR - TENNIS CH
+http://4979.solafile.com:2082/110020303502318/11516111/122496
+#EXTINF:-1 tvg-ID="" tvg-name="FR - JOURNAL DU GOLF" tvg-logo="http://logo.123sat.net/newlogo/GOLF-TV.jpg" group-title="EU| FRANCE SPORT",FR - JOURNAL DU GOLF
+http://4979.solafile.com:2082/110020303502318/11516111/151534
+#EXTINF:-1 tvg-ID="" tvg-name="FR - LUCK AND JACK" tvg-logo="http://logo.123sat.net/newlogo/luckyjack.png" group-title="EU| FRANCE SPORT",FR - LUCK AND JACK
+http://4979.solafile.com:2082/110020303502318/11516111/151533
+#EXTINF:-1 tvg-ID="" tvg-name="FR - MGG" tvg-logo="https://www.tvchannellists.com/wiki/images/7/77/MGG_TV.png" group-title="EU| FRANCE SPORT",FR - MGG
+http://4979.solafile.com:2082/110020303502318/11516111/85850
+#EXTINF:-1 tvg-ID="oltv.fr" tvg-name="FR - OLPLAY" tvg-logo="https://media.ol.fr/uploads/assets/Logo_Olympique_Lyonnais_987189b669.png" group-title="EU| FRANCE SPORT",FR - OLPLAY
+http://4979.solafile.com:2082/110020303502318/11516111/122517
+#EXTINF:-1 tvg-ID="sportenfrance.fr" tvg-name="FR - SPORT EN FRANCE" tvg-logo="http://logo.protv.cc/picons/logos/sportenfrance.png" group-title="EU| FRANCE SPORT",FR - SPORT EN FRANCE
+http://4979.solafile.com:2082/110020303502318/11516111/85808
+#EXTINF:-1 tvg-ID="tracesportstars.fr" tvg-name="FR - TRACE SPORT" tvg-logo="http://logo.123sat.net/newlogo/tracesports.png" group-title="EU| FRANCE SPORT",FR - TRACE SPORT
+http://4979.solafile.com:2082/110020303502318/11516111/122524
+#EXTINF:-1 tvg-ID="syfy.fr" tvg-name="FR - W-SPORT" tvg-logo="http://logo.protv.cc/picons/logos/france/SYFYHD.png" group-title="EU| FRANCE SPORT",FR - W-SPORT
+http://4979.solafile.com:2082/110020303502318/11516111/249787
+#EXTINF:-1 tvg-ID="motorstv.fr" tvg-name="FR - MOTORSPORTS" tvg-logo="http://logo.123sat.net/logo/france/motorsport_tv_fr.png" group-title="EU| FRANCE SPORT",FR - MOTORSPORTS
+http://4979.solafile.com:2082/110020303502318/11516111/15465
+#EXTINF:-1 tvg-ID="equidia.fr" tvg-name="FR - EQUIDIA" tvg-logo="http://logo.123sat.net/logo2026/logos/269.png" group-title="EU| FRANCE SPORT",FR - EQUIDIA
+http://4979.solafile.com:2082/110020303502318/11516111/243386
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIPE FOOT LIVE" tvg-logo="http://logo.123sat.net/logo2026/logos/6245.png" group-title="EU| FRANCE SPORT",FR - EQUIPE FOOT LIVE
+http://4979.solafile.com:2082/110020303502318/11516111/248844
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIPE LIVE 1" tvg-logo="http://logo.123sat.net/logo2026/logos/6245.png" group-title="EU| FRANCE SPORT",FR - EQUIPE LIVE 1
+http://4979.solafile.com:2082/110020303502318/11516111/194990
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIPE LIVE 2" tvg-logo="http://logo.123sat.net/logo2026/logos/6245.png" group-title="EU| FRANCE SPORT",FR - EQUIPE LIVE 2
+http://4979.solafile.com:2082/110020303502318/11516111/194991
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIPE LIVE 3" tvg-logo="http://logo.123sat.net/logo2026/logos/6245.png" group-title="EU| FRANCE SPORT",FR - EQUIPE LIVE 3
+http://4979.solafile.com:2082/110020303502318/11516111/278549
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIDIA RACING 1" tvg-logo="http://logo.123sat.net/logo2026/logos/269.png" group-title="EU| FRANCE SPORT",FR - EQUIDIA RACING 1
+http://4979.solafile.com:2082/110020303502318/11516111/243391
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIDIA RACING 2" tvg-logo="http://logo.123sat.net/logo2026/logos/269.png" group-title="EU| FRANCE SPORT",FR - EQUIDIA RACING 2
+http://4979.solafile.com:2082/110020303502318/11516111/243392
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIDIA RACING 3" tvg-logo="http://logo.123sat.net/logo2026/logos/269.png" group-title="EU| FRANCE SPORT",FR - EQUIDIA RACING 3
+http://4979.solafile.com:2082/110020303502318/11516111/243393
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIDIA RACING 4" tvg-logo="http://logo.123sat.net/logo2026/logos/269.png" group-title="EU| FRANCE SPORT",FR - EQUIDIA RACING 4
+http://4979.solafile.com:2082/110020303502318/11516111/243394
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIDIA RACING 5" tvg-logo="http://logo.123sat.net/logo2026/logos/269.png" group-title="EU| FRANCE SPORT",FR - EQUIDIA RACING 5
+http://4979.solafile.com:2082/110020303502318/11516111/243395
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIDIA RACING GALOP" tvg-logo="http://logo.123sat.net/logo2026/logos/269.png" group-title="EU| FRANCE SPORT",FR - EQUIDIA RACING GALOP
+http://4979.solafile.com:2082/110020303502318/11516111/194786
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIDIA RACING MAG" tvg-logo="http://logo.123sat.net/logo2026/logos/269.png" group-title="EU| FRANCE SPORT",FR - EQUIDIA RACING MAG
+http://4979.solafile.com:2082/110020303502318/11516111/194787
+#EXTINF:-1 tvg-ID="lequipe21.fr" tvg-name="FR - EQUIDIA RACING TROT" tvg-logo="http://logo.123sat.net/logo2026/logos/269.png" group-title="EU| FRANCE SPORT",FR - EQUIDIA RACING TROT
+http://4979.solafile.com:2082/110020303502318/11516111/194785
+#EXTINF:-1 tvg-ID="eurosport3601.fr" tvg-name="FR - EUROSPORT360 1 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/6297.png" group-title="EU| FRANCE SPORT",FR - EUROSPORT360 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122473
+#EXTINF:-1 tvg-ID="eurosport3602.fr" tvg-name="FR - EUROSPORT360 2 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/6297.png" group-title="EU| FRANCE SPORT",FR - EUROSPORT360 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122472
+#EXTINF:-1 tvg-ID="eurosport3603.fr" tvg-name="FR - EUROSPORT360 3 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/6297.png" group-title="EU| FRANCE SPORT",FR - EUROSPORT360 3 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122471
+#EXTINF:-1 tvg-ID="eurosport3604.fr" tvg-name="FR - EUROSPORT360 4 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/6297.png" group-title="EU| FRANCE SPORT",FR - EUROSPORT360 4 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122470
+#EXTINF:-1 tvg-ID="eurosport3605.fr" tvg-name="FR - EUROSPORT360 5 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/6297.png" group-title="EU| FRANCE SPORT",FR - EUROSPORT360 5 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122469
+#EXTINF:-1 tvg-ID="eurosport3606.fr" tvg-name="FR - EUROSPORT360 6 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/6297.png" group-title="EU| FRANCE SPORT",FR - EUROSPORT360 6 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122468
+#EXTINF:-1 tvg-ID="eurosport3607.fr" tvg-name="FR - EUROSPORT360 7 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/6297.png" group-title="EU| FRANCE SPORT",FR - EUROSPORT360 7 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122467
+#EXTINF:-1 tvg-ID="eurosport3608.fr" tvg-name="FR - EUROSPORT360 8 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/6297.png" group-title="EU| FRANCE SPORT",FR - EUROSPORT360 8 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122466
+#EXTINF:-1 tvg-ID="rmcsport1.fr" tvg-name="FR - RMC SPORT 1 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/9009.png" group-title="EU| FRANCE RMC",FR - RMC SPORT 1 HD
+http://4979.solafile.com:2082/110020303502318/11516111/159515
+#EXTINF:-1 tvg-ID="rmcsport1.fr" tvg-name="FR - RMC SPORT 1 FHD" tvg-logo="http://logo.123sat.net/logo2026/logos/9009.png" group-title="EU| FRANCE RMC",FR - RMC SPORT 1 FHD
+http://4979.solafile.com:2082/110020303502318/11516111/122499
+#EXTINF:-1 tvg-ID="rmcsport2.fr" tvg-name="FR - RMC SPORT 2 HD" tvg-logo="http://logo.123sat.net/logo2026/logos/9000.png" group-title="EU| FRANCE RMC",FR - RMC SPORT 2 HD
+http://4979.solafile.com:2082/110020303502318/11516111/122498
+#EXTINF:-1 tvg-ID="" tvg-name="FR - RMC SPORT LIVE 3" tvg-logo="http://logo.protv.cc/picons-dino/logos/rmcsport3.png" group-title="EU| FRANCE RMC",FR - RMC SPORT LIVE 3
+http://4979.solafile.com:2082/110020303502318/11516111/122506
+#EXTINF:-1 tvg-ID="" tvg-name="FR - RMC SPORT LIVE 4" tvg-logo="http://logo.protv.cc/picons-dino/logos/RMC-SPORT-LIVE-4-HD.png" group-title="EU| FRANCE RMC",FR - RMC SPORT LIVE 4
+http://4979.solafile.com:2082/110020303502318/11516111/122507
+#EXTINF:-1 tvg-ID="rmcstory.fr" tvg-name="FR - RMC AFTER FOOT" tvg-logo="http://logo.123sat.net/logo2026/logos/247.png" group-title="EU| FRANCE RMC",FR - RMC AFTER FOOT
+http://4979.solafile.com:2082/110020303502318/11516111/83294x
